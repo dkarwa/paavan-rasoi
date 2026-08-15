@@ -412,6 +412,18 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
   color: var(--ink-soft);
 }
 
+.involved__whatsapp {
+  display: inline-block;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: var(--terracotta-deep);
+  text-decoration: none;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease;
+}
+
+.involved__whatsapp:hover { border-color: var(--terracotta-deep); }
+
 /* Footer */
 
 .footer {
