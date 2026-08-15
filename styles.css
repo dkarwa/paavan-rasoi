@@ -390,7 +390,9 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
 }
 
 .involved__cta {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   background: var(--terracotta);
   color: #fff;
   text-decoration: none;
@@ -406,15 +408,21 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
   transform: translateY(-1px);
 }
 
+.involved__wa-icon {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
 .involved__email {
-  margin-top: 14px;
+  margin-top: 10px;
   font-size: 0.9rem;
   color: var(--ink-soft);
 }
 
-.involved__whatsapp {
+.involved__secondary {
   display: inline-block;
-  margin-top: 10px;
+  margin-top: 28px;
   font-size: 0.9rem;
   color: var(--terracotta-deep);
   text-decoration: none;
@@ -422,7 +430,7 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
   transition: border-color 0.2s ease;
 }
 
-.involved__whatsapp:hover { border-color: var(--terracotta-deep); }
+.involved__secondary:hover { border-color: var(--terracotta-deep); }
 
 /* Footer */
 
