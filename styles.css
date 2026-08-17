@@ -156,6 +156,23 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
 
 .story p { max-width: 620px; font-size: 1.05rem; }
 
+.story__location {
+  margin-top: 8px;
+  padding-top: 20px;
+  border-top: 1px solid var(--cream-deep);
+  font-size: 0.95rem;
+}
+
+.story__location-label {
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--saffron-deep);
+  margin-right: 10px;
+}
+
 /* Quote block */
 
 .quote-block {
@@ -256,47 +273,6 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
   font-style: italic;
 }
 
-/* Founder */
-
-.founder { padding: 24px 0 88px; }
-
-.founder__grid {
-  display: grid;
-  gap: 32px;
-  align-items: center;
-}
-
-.founder__figure { margin: 0; }
-
-.founder__figure img {
-  border-radius: 16px;
-  box-shadow: 0 16px 36px rgba(43,33,24,0.18);
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  width: 100%;
-}
-
-.founder__text h2 { color: var(--terracotta-deep); }
-
-.founder__quote {
-  margin: 28px 0 0;
-  padding: 4px 0 0 24px;
-  border-left: 3px solid var(--saffron);
-  font-family: var(--font-display);
-  font-style: italic;
-  font-weight: 400;
-  color: var(--terracotta-deep);
-  font-size: 1.15rem;
-  line-height: 1.5;
-}
-
-@media (min-width: 720px) {
-  .founder__grid {
-    grid-template-columns: minmax(240px, 340px) 1fr;
-    gap: 56px;
-  }
-}
-
 /* Get involved */
 
 .involved {
@@ -308,86 +284,6 @@ p { margin: 0 0 16px; color: var(--ink-soft); }
 .involved h2 { color: var(--terracotta-deep); }
 
 .involved p { max-width: 480px; margin-left: auto; margin-right: auto; }
-
-.donate-card {
-  text-align: left;
-  background: var(--cream);
-  border-radius: 16px;
-  padding: 28px 28px 24px;
-  margin: 8px 0 36px;
-  box-shadow: 0 12px 30px rgba(43,33,24,0.1);
-}
-
-.donate-card .eyebrow { margin-bottom: 14px; }
-
-.donate-card__bank {
-  font-family: var(--font-display);
-  font-style: italic;
-  font-size: 1.15rem;
-  color: var(--terracotta-deep);
-  margin: 0 0 18px;
-}
-
-.donate-card__details {
-  margin: 0 0 16px;
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-}
-
-.donate-card__row {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 6px 16px;
-  padding-bottom: 12px;
-  border-bottom: 1px solid var(--cream-deep);
-}
-
-.donate-card__row dt {
-  font-size: 0.85rem;
-  color: var(--ink-soft);
-}
-
-.donate-card__row dd {
-  margin: 0;
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.donate-card__value {
-  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
-  font-size: 0.95rem;
-  font-weight: 600;
-  color: var(--ink);
-  letter-spacing: 0.02em;
-}
-
-.copy-btn {
-  font-family: var(--font);
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: var(--saffron-deep);
-  background: var(--cream-deep);
-  border: none;
-  border-radius: 999px;
-  padding: 4px 12px;
-  cursor: pointer;
-  transition: background 0.2s ease, color 0.2s ease;
-}
-
-.copy-btn:hover { background: var(--saffron); color: #fff; }
-
-.copy-btn.is-copied { background: var(--terracotta); color: #fff; }
-
-.donate-card__note {
-  margin: 0;
-  font-size: 0.8rem;
-  color: var(--ink-soft);
-  font-style: italic;
-}
 
 .involved__cta {
   display: inline-flex;
